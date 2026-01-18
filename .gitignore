@@ -17,8 +17,6 @@ expo-env.d.ts
 *.p12
 *.key
 *.mobileprovision
-.env
-.env.local
 
 # Metro
 .metro-health-check*
@@ -43,3 +41,7 @@ app-example
 # generated native folders
 /ios
 /android
+config.bat
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
